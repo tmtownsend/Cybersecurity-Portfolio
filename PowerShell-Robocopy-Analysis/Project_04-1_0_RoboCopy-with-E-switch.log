@@ -1,0 +1,70 @@
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Sunday, January 25, 2026 1:32:49 PM
+   Source : C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data\
+     Dest : C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data_E-switch\
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+	  New Dir          0	C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data\
+	  New Dir          0	C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data\Project_04-1_RoboCopy_Data\
+	  New Dir          1	C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data\Project_04-1_RoboCopy_Data\Accounts\
+	    New File  		   11612	Customer-List.xlsx 99%  100%  
+	  New Dir          3	C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data\Project_04-1_RoboCopy_Data\Accounts\Work\
+	    New File  		  246891	Companies01.pdf 99%  100%  
+	    New File  		  150402	Horse-Bookie-Records.ods 99%  100%  
+	    New File  		   89693	Horse-Bookie.ods 99%  100%  
+	  New Dir          7	C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data\Project_04-1_RoboCopy_Data\Accounts\Work\Y\
+	    New File  		   15222	SuperiorIndustries_TimeSheet.xlsx 99%  100%  
+	    New File  		   15360	SuperiorIndustries_TimeSheet_hg.xlsx 99%  100%  
+	    New File  		   15371	SuperiorIndustries_TimeSheet_lb.xlsx 99%  100%  
+	    New File  		   15292	SuperiorIndustries_TimeSheet_qc.xlsx 99%  100%  
+	    New File  		   15379	SuperiorIndustries_TimeSheet_td.xlsx 99%  100%  
+	    New File  		   15264	SuperiorIndustries_TimeSheet_ud.xlsx 99%  100%  
+	    New File  		   15381	SuperiorIndustries_TimeSheet_vc.xlsx 99%  100%  
+	  New Dir          0	C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data\Project_04-1_RoboCopy_Data\Accounts\Work\Y\W\
+	  New Dir          2	C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data\Project_04-1_RoboCopy_Data\Lit\
+	    New File  		  560045	Grimms' Fairy Tales.txt 99%  100%  
+	    New File  		   1.2 m	Moby-Dick.txt 82%   99%  100%  
+	  New Dir          0	C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data\Project_04-1_RoboCopy_Data\Lit\Z\
+	  New Dir          0	C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data\Project_04-1_RoboCopy_Data\Lit\Z\Y\
+	  New Dir          0	C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data\Project_04-1_RoboCopy_Data\Lit\Z\Y\X\
+	  New Dir          4	C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data\Project_04-1_RoboCopy_Data\Space\
+	    New File  		  453510	iss064e010556_th.jpg 99%  100%  
+	    New File  		  118863	jpegPIA24972.width-1280.jpg 99%  100%  
+	    New File  		  103500	jpegPIA24975.width-1280.jpg 99%  100%  
+	    New File  		  25.7 m	VOYAGER II-URANUS FLY BY National Archives and Records Admin.mp3  3.8%  7.7% 11.6% 15.5% 19.4% 23.3% 27.2% 31.0% 34.9% 38.8% 42.7% 46.6% 50.5% 54.4% 58.2% 62.1% 66.0% 69.9% 73.8% 77.7% 81.6% 85.4% 89.3% 93.2% 97.1% 99.9%100%  
+	  New Dir          1	C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data\Project_04-1_RoboCopy_Data\Space\X\
+	    New File  		   88505	Construction_Company.ods 99%  100%  
+	  New Dir          8	C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data\Project_04-1_RoboCopy_Data\Think\
+	    New File  		  398292	Charles-Louis de Secondat, baron de Montesquieu tome II.txt 99%  100%  
+	    New File  		  374358	Charles-Louis de Secondat.txt 99%  100%  
+	    New File  		  310340	Early_Greek_Philosophy.txt 99%  100%  
+	    New File  		  395928	Lettres Persanes, by Montesquieu..html 99%  100%  
+	    New File  		   1.4 m	Leviathan, by Thomas Hobbes.html 68%   99%  100%  
+	    New File  		  425351	Marcus Aurelius.txt 99%  100%  
+	    New File  		  368607	Rousseau.txt 99%  100%  
+	    New File  		  346181	Second Treatise Of Government, by John Locke.html 99%  100%  
+	  New Dir          1	C:\Work\Module_4\Project_04-1\Project_04-1_RoboCopy_Data\Project_04-1_RoboCopy_Data\Think\Work\
+	    New File  		    3267	Bookie-Records.odb 97%  100%  
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :        14        14         0         0         0         0
+   Files :        27        27         0         0         0         0
+   Bytes :   32.74 m   32.74 m         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+
+
+   Speed :           365,225,425 Bytes/sec.
+   Speed :            20,898.367 MegaBytes/min.
+   Ended : Sunday, January 25, 2026 1:32:49 PM
+
